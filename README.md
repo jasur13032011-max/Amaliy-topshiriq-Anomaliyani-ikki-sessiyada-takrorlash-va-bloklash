@@ -1,0 +1,1 @@
+# Amaliy-topshiriq-Anomaliyani-ikki-sessiyada-takrorlash-va-bloklash
